@@ -1,71 +1,85 @@
-# Getting Started with Create React App
+Clothing Brand Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern React application for a clothing e-commerce store. Features a guest cart system, responsive design, and seamless authentication integration.
 
-## Available Scripts
+🛠 Tech Stack
 
-In the project directory, you can run:
+Library: React (v18)
 
-### `npm start`
+Routing: React Router DOM (v6)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+State Management: Context API (StoreProvider) + useReducer
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+HTTP Client: Axios
 
-### `npm test`
+Styling: Plain CSS (Modular & Global)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+🚀 Getting Started
 
-### `npm run build`
+Prerequisites
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Node.js (v14+)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Backend server running on port 5000
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Installation
 
-### `npm run eject`
+Navigate to the frontend folder and install dependencies:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+cd frontend
+npm install
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Note: If you encounter dependency conflicts, try deleting node_modules and running npm install again.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+2. Configuration
 
-## Learn More
+The application is pre-configured to talk to http://localhost:5000/api.
+If you need to change this, check src/context/Store.jsx.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+3. Running the App
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+npm start
 
-### Code Splitting
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The app will open at http://localhost:3000.
 
-### Analyzing the Bundle Size
+📦 Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+🛒 Shopping Cart
 
-### Making a Progressive Web App
+Guest Mode: Users can add items to the cart without logging in (persisted in localStorage).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Auto-Merge: When a guest logs in, their local items are automatically uploaded and merged with their database cart.
 
-### Advanced Configuration
+Management: Users can view totals and delete items directly from the cart page.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+🔐 Authentication
 
-### Deployment
+User Registration & Login
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+JWT Token handling with Axios Interceptors
 
-### `npm run build` fails to minify
+Protected Routes (Checkout, Orders)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-"# clothing_app" 
+Auto-redirects (e.g., trying to access Login while logged in redirects to Home)
+
+🛍 Product Browsing
+
+Filters: Category (Men/Women), Size, and Price Range.
+
+Search: Real-time text search.
+
+Pagination: Browse through pages of products.
+
+📄 Pages
+
+Home: Hero banner and featured categories.
+
+Shop: Main product listing with sidebar filters.
+
+Product Detail: Full view with size selection.
+
+Cart & Checkout: Order summary and mock payment flow.
+
+My Orders: History of past purchases.
